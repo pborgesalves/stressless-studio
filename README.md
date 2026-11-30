@@ -53,8 +53,9 @@ Each service solves a specific problem. Explore the full list on [stressless.dev
 | Product | Description | Links |
 | --- | --- | --- |
 | [**Upcome**](https://upcome.app/) | AI learning platform for kids ages 6–14: math, reading, and science with the CPA method, 15 minutes a day. Safe, ad-free, COPPA-compliant | [Website](https://upcome.app/) · [Case study](https://www.stressless.dev/upcome/) |
-| **Neon** *(in development)* | Business growth for shops, restaurants, and cafés — reviews, social, guest menus, and local visibility in one dashboard | [Case study](https://www.stressless.dev/neon/) |
+| [**Neon**](https://tryneon.app/) *(in development)* | Business growth for shops, restaurants, and cafés — reviews, social, guest menus, and local visibility in one dashboard | [Website](https://tryneon.app/) · [Case study](https://www.stressless.dev/neon/) |
 | **Neon POS** | Point of sale for local shops: till, kitchen, and guest ordering in one system, online or off | [Case study](https://www.stressless.dev/neon-pos/) |
+| [**OneUrb**](https://oneurb.com/) | Every city at a glance: top local news from local publishers, ranked and summarized with links to the source — plus city guides, events, and places | [Website](https://oneurb.com/) · [Case study](https://www.stressless.dev/oneurb/) |
 
 ---
 
