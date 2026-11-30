@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pborgesalves.github.io/stressless-studio/sitemap.xml
