@@ -4,7 +4,7 @@
 
 **A senior [software studio in Vietnam](https://www.stressless.dev/about/) building clean, conversion-focused products for startups, agencies, and local businesses.**
 
-[Website](https://www.stressless.dev/) · [Services](https://www.stressless.dev/services/) · [Products](https://www.stressless.dev/upcome/) · [Blog](https://www.stressless.dev/blog/) · [Get a quote](https://www.stressless.dev/contact/)
+[Website](https://www.stressless.dev/) · [Services](https://www.stressless.dev/services/) · [Products](https://upcome.app/) · [Blog](https://www.stressless.dev/blog/) · [Get a quote](https://www.stressless.dev/contact/)
 
 </div>
 
@@ -48,13 +48,13 @@ Each service solves a specific problem. Explore the full list on [stressless.dev
 
 ## 📦 Products
 
-[Things we've built and run ourselves](https://www.stressless.dev/):
+[Things we've built and run ourselves](https://www.stressless.dev/) — real products with real users:
 
-| Product | Description |
-| --- | --- |
-| [**Upcome**](https://www.stressless.dev/upcome/) | Adaptive learning for kids ages 6–14: math, reading, and science with the CPA method, 15 minutes a day |
-| [**Neon**](https://www.stressless.dev/neon/) | Business growth for shops, restaurants, and cafés — reviews, social, guest menus, and local visibility in one dashboard |
-| [**Neon POS**](https://www.stressless.dev/neon-pos/) | Point of sale for local shops: till, kitchen, and guest ordering in one system, online or off |
+| Product | Description | Links |
+| --- | --- | --- |
+| [**Upcome**](https://upcome.app/) | AI learning platform for kids ages 6–14: math, reading, and science with the CPA method, 15 minutes a day. Safe, ad-free, COPPA-compliant | [Website](https://upcome.app/) · [Case study](https://www.stressless.dev/upcome/) |
+| **Neon** *(in development)* | Business growth for shops, restaurants, and cafés — reviews, social, guest menus, and local visibility in one dashboard | [Case study](https://www.stressless.dev/neon/) |
+| **Neon POS** | Point of sale for local shops: till, kitchen, and guest ordering in one system, online or off | [Case study](https://www.stressless.dev/neon-pos/) |
 
 ---
 
